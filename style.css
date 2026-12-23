@@ -1,0 +1,5 @@
+body { background: #111; color: white; font-family: Arial; text-align: center; }
+.box { width: 500px; margin: 50px auto; background: #222; padding: 20px; border-radius: 15px; }
+#chat { height: 300px; overflow-y: auto; background: white; color: black; padding: 10px; border-radius: 10px; text-align: left; }
+input { width: 70%; padding: 10px; margin-top: 10px; }
+button { padding: 10px 20px; background: orange; border: none; cursor: pointer; }
